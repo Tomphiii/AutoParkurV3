@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "autoparkour",
+  "version": "${version}",
+  "name": "AutoParkour AI v3",
+  "description": "Plně autonomní AI parkour engine v3 s per-frame lidskou kamerou, fázovým rozběhem na 3b+1y/4b, 45° air-strafe boostem, řetězením a detekcí generovaných bloků pro Minecraft 26.3.",
+  "authors": ["AutoParkour"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cz.autoparkour.AutoParkourClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "~${minecraft_version}",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
